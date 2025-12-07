@@ -1,0 +1,21 @@
+user_id,name,email,age,country
+1,Alice Johnson,alice@example.com,24,USA
+2,Bob Smith,bob@example.com,30,Canada
+3,Charlie Kim,charlie@example.com,28,Korea
+4,Diana Patel,diana@example.com,35,India
+5,Edward Lee,edward@example.com,41,UK
+6,Fatima Zahra,fatima@example.com,22,UAE
+7,George Brown,george@example.com,33,USA
+8,Hannah Davis,hannah@example.com,26,Germany
+9,Ivan Petrov,ivan@example.com,29,Russia
+10,Jenna Wilson,jenna@example.com,31,Australia
+11,Kevin Park,kevin@example.com,27,Korea
+12,Linda Green,linda@example.com,38,USA
+13,Marco Silva,marco@example.com,25,Brazil
+14,Nina Lopez,nina@example.com,34,Spain
+15,Omar Hassan,omar@example.com,40,Egypt
+16,Paula Schmidt,paula@example.com,23,Germany
+17,Quincy Adams,quincy@example.com,36,USA
+18,Rachel Chen,rachel@example.com,32,China
+19,Sam Torres,sam@example.com,28,Mexico
+20,Tina Morgan,tina@example.com,37,Canada

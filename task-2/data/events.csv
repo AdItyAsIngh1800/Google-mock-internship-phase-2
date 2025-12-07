@@ -1,0 +1,11 @@
+event_id,event_name,category,event_date
+1,Login Activity,System,2024-01-10
+2,File Upload,Productivity,2024-01-12
+3,Report Generation,Analytics,2024-01-14
+4,Comment Posted,Social,2024-01-16
+5,Password Change,Security,2024-01-18
+6,Data Export,Analytics,2024-01-20
+7,Image Upload,Media,2024-01-22
+8,Video Playback,Media,2024-01-25
+9,Account Deletion,Security,2024-01-28
+10,Profile Update,Social,2024-01-30
